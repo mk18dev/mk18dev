@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
+.pytest_cache/
+out/
+cards/
+dist/
+preview*.png
