@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mk18dev-profile-signal"
+version = "1.0.0"
+description = "Original contribution signal for the mk18dev GitHub profile"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kooroush Masoumi" }]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mk18dev.cv"
+Repository = "https://github.com/mk18dev/mk18dev"
+
+[project.scripts]
+profile-signal = "profile_cards.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+profile_cards = ["*.woff2", "OFL-Archivo.txt"]
